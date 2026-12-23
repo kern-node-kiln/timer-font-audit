@@ -1,0 +1,1 @@
+Reads nginx font subset timer entries from stdin and outputs sorted CSV rows. Supports -q to suppress header output during cron runs.
