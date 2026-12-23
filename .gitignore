@@ -1,0 +1,7 @@
+# timer-font-audit (kern-node-kiln) local ignores
+.env
+data/
+.idea/
+*.swo
+coverage/
+*.log
